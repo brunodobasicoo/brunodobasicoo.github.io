@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bruno Carvalho · Programador</title>
+  <meta name="description" content="Portfólio de Bruno Carvalho, programador. Aplicações web feitas para negócios reais.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0b0e">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fundo animado -->
+  <div class="fundo" aria-hidden="true">
+    <div class="grelha"></div>
+    <div class="mancha m1"></div>
+    <div class="mancha m2"></div>
+    <div class="mancha m3"></div>
+    <div class="foco"></div>
+  </div>
+  <div class="progresso" aria-hidden="true"></div>
+
+  <header class="topo">
+    <a href="#inicio" class="marca"><span class="ponto"></span><span class="texto-marca">Bruno Carvalho</span></a>
+    <nav>
+      <a href="#projetos">Projetos</a>
+      <a href="#percurso">Percurso</a>
+      <a href="#contactos">Contactos</a>
+      <span class="indicador" aria-hidden="true"></span>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INÍCIO -->
+    <section id="inicio" class="intro">
+      <p class="sobretitulo revelar"><span class="estado"></span>Tech Analyst na Deloitte · Porto</p>
+      <h1 class="titulo-animado">
+        <span class="palavra">Faço</span>
+        <span class="palavra">aplicações</span>
+        <span class="palavra">web</span>
+        <span class="palavra">para</span>
+        <span class="rotativo" aria-live="polite"><span class="rot-texto gradiente">negócios reais.</span></span>
+      </h1>
+      <p class="lead revelar" style="--atraso: .9s">
+        Engenheiro informático formado na UTAD e Tech Analyst na Deloitte, onde desenvolvo
+        soluções de IA agêntica. Também desenhei e pus a funcionar as aplicações que a
+        Pizzaria do Vizinho usa no dia a dia: cashback, ementa digital, registo de ponto
+        e preparação de posts para o Instagram.
+      </p>
+      <div class="acoes revelar" style="--atraso: 1.05s">
+        <a href="#projetos" class="botao primario magnetico">Ver projetos <span aria-hidden="true">→</span></a>
+        <a href="#contactos" class="botao">Falar comigo</a>
+      </div>
+
+      <dl class="numeros revelar" style="--atraso: 1.2s">
+        <div><dt><span class="contador" data-alvo="4">0</span></dt><dd>apps em uso diário</dd></div>
+        <div><dt><span class="contador" data-alvo="1">0</span></dt><dd>servidor gerido por mim</dd></div>
+        <div><dt><span class="contador" data-alvo="2">0</span></dt><dd>anos em investigação</dd></div>
+      </dl>
+
+      <a href="#projetos" class="descer" aria-label="Descer para os projetos"><span></span></a>
+    </section>
+
+    <!-- FAIXA DE TECNOLOGIAS -->
+    <div class="faixa" aria-label="Tecnologias que uso">
+      <div class="faixa-trilho">
+        <ul>
+          <li>Next.js</li><li>TypeScript</li><li>React</li><li>Node.js</li><li>PostgreSQL</li>
+          <li>Supabase</li><li>SQLite</li><li>Prisma</li><li>Docker</li><li>.NET</li><li>C#</li>
+          <li>gRPC</li><li>MQTT</li><li>SQL</li><li>IA agêntica</li><li>Google Gemini</li><li>FFmpeg</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>Next.js</li><li>TypeScript</li><li>React</li><li>Node.js</li><li>PostgreSQL</li>
+          <li>Supabase</li><li>SQLite</li><li>Prisma</li><li>Docker</li><li>.NET</li><li>C#</li>
+          <li>gRPC</li><li>MQTT</li><li>SQL</li><li>IA agêntica</li><li>Google Gemini</li><li>FFmpeg</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PROJETOS -->
+    <section id="projetos">
+      <div class="cabecalho-seccao revelar">
+        <span class="numero-seccao">01</span>
+        <h2>Projetos</h2>
+        <p>Aplicações que estão a ser usadas todos os dias, por clientes e funcionários reais.</p>
+      </div>
+
+      <div class="grelha-projetos">
+        <article class="projeto revelar grande" style="--cor: #7cc4a4">
+          <div class="projeto-topo">
+            <span class="icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM14 19h2M19 14h2"/></svg>
+            </span>
+            <a class="ligacao" href="https://cashback.62-83-177-139.sslip.io" target="_blank" rel="noopener">Ver app <span aria-hidden="true">↗</span></a>
+          </div>
+          <h3>Cashback da Pizzaria do Vizinho</h3>
+          <p>
+            Programa de fidelização no telemóvel. O cliente acumula 5% de cada compra e mostra um
+            código QR que muda a cada 2 minutos. No balcão, o funcionário lê o código com a câmara e
+            regista a compra ou o desconto. O dono tem um painel com estatísticas, fecho do dia,
+            relatório mensal, campanhas e gestão da equipa.
+          </p>
+          <ul class="destaques">
+            <li>Toda a lógica de saldo e permissões vive na base de dados: não pode ser contornada a partir do telemóvel.</li>
+            <li>Testes automáticos à base de dados antes de cada publicação.</li>
+            <li>Cópias de segurança encriptadas todas as noites. Cumpre o RGPD.</li>
+          </ul>
+          <ul class="tecnologias">
+            <li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>Docker</li>
+          </ul>
+        </article>
+
+        <article class="projeto revelar" style="--cor: #c78bf0">
+          <div class="projeto-topo">
+            <span class="icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>
+            </span>
+            <span class="nota">Uso interno</span>
+          </div>
+          <h3>Instagram com IA</h3>
+          <p>
+            A IA olha para a previsão do tempo, datas e eventos e sugere posts para a semana.
+            Cria posts, carrosséis e stories com três propostas de texto, e monta Reels em vídeo
+            a partir das fotos e vídeos da pizzaria.
+          </p>
+          <ul class="destaques">
+            <li>Calendário com rascunhos, agendados, atrasados e publicados.</li>
+            <li>Gera stories 1080×1920 e vídeos 9:16 no próprio servidor.</li>
+          </ul>
+          <ul class="tecnologias">
+            <li>Next.js</li><li>Google Gemini</li><li>SQLite</li><li>FFmpeg</li>
+          </ul>
+        </article>
+
+        <article class="projeto revelar" style="--cor: #f0b46b">
+          <div class="projeto-topo">
+            <span class="icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+            </span>
+            <a class="ligacao" href="https://ementa.62-83-177-139.sslip.io" target="_blank" rel="noopener">Ver ementa <span aria-hidden="true">↗</span></a>
+          </div>
+          <h3>Ementa digital</h3>
+          <p>
+            A ementa que os clientes abrem pelo QR code da mesa, com um backoffice para mudar
+            pratos, preços e fotos. Cada gravação fica guardada como versão e pode ser reposta.
+            Gera também a ementa em papel A3 e os cartões das mesas.
+          </p>
+          <ul class="destaques">
+            <li>Estatísticas anónimas de visitas e pesquisas, sem cookies.</li>
+          </ul>
+          <ul class="tecnologias">
+            <li>Node.js</li><li>Express</li><li>SQLite</li>
+          </ul>
+        </article>
+
+        <article class="projeto revelar" style="--cor: #6fb3f2">
+          <div class="projeto-topo">
+            <span class="icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            </span>
+            <span class="nota">Uso interno</span>
+          </div>
+          <h3>Registo de ponto com GPS</h3>
+          <p>
+            Os funcionários picam a entrada e a saída no telemóvel com um PIN, e a picagem só é
+            aceite dentro da pizzaria. Os gerentes veem os turnos, recebem alertas e exportam mapas
+            em Excel e PDF.
+          </p>
+          <ul class="destaques">
+            <li>As coordenadas nunca são guardadas.</li>
+            <li>As marcações não podem ser apagadas: as correções ficam com histórico.</li>
+          </ul>
+          <ul class="tecnologias">
+            <li>Next.js</li><li>Prisma</li><li>SQLite</li><li>PWA</li>
+          </ul>
+        </article>
+
+        <article class="projeto revelar servidor" style="--cor: #9aa0ad">
+          <div class="projeto-topo">
+            <span class="icone" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
+            </span>
+          </div>
+          <h3>Um servidor para tudo</h3>
+          <p>
+            Todas as apps da pizzaria correm num servidor próprio que eu configuro e mantenho,
+            com Docker, HTTPS automático e cópias de segurança diárias.
+          </p>
+          <div class="terminal" aria-hidden="true">
+            <span class="t-linha"><span class="t-prompt">$</span> docker compose ps</span>
+            <span class="t-linha t-ok">cashback &nbsp;running</span>
+            <span class="t-linha t-ok">ementa &nbsp;&nbsp;&nbsp;running</span>
+            <span class="t-linha t-ok">picagem &nbsp;&nbsp;running</span>
+            <span class="t-linha t-ok">social &nbsp;&nbsp;&nbsp;running</span>
+          </div>
+        </article>
+      </div>
+
+    <!-- PERCURSO -->
+    <section id="percurso">
+      <div class="cabecalho-seccao revelar">
+        <span class="numero-seccao">02</span>
+        <h2>Percurso</h2>
+      </div>
+      <ol class="linha">
+        <li class="revelar">
+          <span class="datas">2026 – hoje</span>
+          <div>
+            <h3>Tech Analyst · Deloitte, Porto</h3>
+            <p>Desenvolvimento de soluções agênticas com IA e manutenção e suporte de websites.</p>
+          </div>
+        </li>
+        <li class="revelar">
+          <span class="datas">2024 – 2025</span>
+          <div>
+            <h3>Bolseiro de investigação · Projeto A-Mover, UTAD</h3>
+            <p>Aplicação de gestão do ciclo de vida de motas elétricas em .NET e serviço de backend que comunica com a mota por MQTT e gRPC.</p>
+          </div>
+        </li>
+        <li class="revelar">
+          <span class="datas">2023 – 2026</span>
+          <div>
+            <h3>Mestrado em Engenharia Informática · UTAD</h3>
+          </div>
+        </li>
+        <li class="revelar">
+          <span class="datas">2020 – 2023</span>
+          <div>
+            <h3>Licenciatura em Engenharia Informática · UTAD</h3>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACTOS -->
+    <section id="contactos" class="contacto-final">
+      <div class="cabecalho-seccao revelar">
+        <span class="numero-seccao">03</span>
+        <h2>Contactos</h2>
+      </div>
+      <p class="grande-frase revelar">Queres falar? <span class="gradiente">Estou por aqui.</span></p>
+      <ul class="contactos revelar">
+        <li><a class="magnetico" href="mailto:brunomanuelcarvalho@hotmail.com">brunomanuelcarvalho@hotmail.com</a></li>
+        <li><a class="magnetico" href="https://www.linkedin.com/in/bruno-carvalho-3a7400238/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a class="magnetico" href="https://www.instagram.com/bcarvalho_02/" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a></li>
+        <li><a class="magnetico" href="https://github.com/brunodobasicoo" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="ano">2026</span> Bruno Carvalho</p>
+    <a href="#inicio" class="voltar">Voltar ao topo ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
